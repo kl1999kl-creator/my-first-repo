@@ -18,7 +18,7 @@ git clone https://github.com/kl1999kl-creator/my-first-repo.git
 
 ## Contributing
 
-Pull requests are wellcome. For major changes, please open an issue first.
+Pull requests are welcome. For major changes, please open an issue first.
 
 ## License
 
